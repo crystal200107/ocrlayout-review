@@ -376,21 +376,3 @@ python3 -m pip install pillow
 ### 能否直接给模型打分？
 
 这个 skill 提供审核流程、数据整理、可视化和评分规范。最终分数由 OpenClaw/Codex 等大模型根据图像和结果判断。
-
-## 发布说明
-
-社区发布时，建议把整个发布包上传：
-
-```text
-paddleocr-vl-layout-review-release/
-├── README.md
-└── paddleocr-vl-layout-review/
-```
-
-真正需要安装的是其中的：
-
-```text
-paddleocr-vl-layout-review/
-```
-
-安装后可通过 `$paddleocr-vl-layout-review` 调用。
