@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaddleOCR-VL Layout Review"
+  short_description: "Review PaddleOCR-VL boxes, labels, and OCR text"
+  default_prompt: "Use $paddleocr-vl-layout-review to audit PaddleOCR-VL layout and OCR outputs against the source page image."
